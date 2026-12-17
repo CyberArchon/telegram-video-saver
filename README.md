@@ -1,25 +1,77 @@
-# Telegram Video Saver · GitHub Pages package
+<p align="center">
+  <img src="assets/icon.png" width="72" height="72" alt="">
+</p>
 
-Prepared for Ramesh Babu (CyberArchon@outlook.com) and the proposed project URL https://cyberarchon.github.io/telegram-video-saver/. Nothing has been deployed. Review the policy, public contact and product claims before publishing. The policy covers 1.6.1; update it when behavior changes.
+<h1 align="center">Telegram Video Saver</h1>
 
-## Option A · dedicated repository
+<p align="center">
+  Save a single video or review a channel by date, then download to a folder you choose.
+</p>
 
-1. Extract the archive locally. Sign in to GitHub as the owner of CyberArchon and create a separate repository named telegram-video-saver. If one already exists, check its contents before changing anything. Do not overwrite another project.
-2. Put index.html, privacy.html, support.html, faq.html, changelog.html, 404.html and assets/ in the repository root on main. Include .nojekyll if available. You do not need the extension ZIP, submission kit, original captures, private notes, logs or test files. README.md is for you.
-3. In Settings → Pages, choose Deploy from a branch, main and /(root). Save, wait for the GitHub Pages deployment and confirm HTTPS.
+<p align="center">
+  <strong>v1.6.1</strong> &nbsp;·&nbsp; Desktop Chrome 120+ &nbsp;·&nbsp; Telegram Web K
+</p>
 
-## Option B · existing user site
+<p align="center">
+  <a href="https://cyberarchon.github.io/telegram-video-saver/">Website</a> ·
+  <a href="https://cyberarchon.github.io/telegram-video-saver/faq.html">FAQ</a> ·
+  <a href="https://cyberarchon.github.io/telegram-video-saver/privacy.html">Privacy policy</a> ·
+  <a href="https://cyberarchon.github.io/telegram-video-saver/support.html">Support</a> ·
+  <a href="https://cyberarchon.github.io/telegram-video-saver/changelog.html">Release notes</a>
+</p>
 
-If you already publish CyberArchon.github.io, create only a new telegram-video-saver/ directory inside its published source and place the same website files inside. Leave the existing homepage and universal-scrolling-screenshot/ folder alone. Use either A or B, not both. If using a custom domain or another repository name, revise the absolute URL in 404.html and every dashboard link.
+<p align="center">
+  <a href="assets/02-channel.png"><img src="assets/02-channel.png" width="49%" alt="Channel scan set to the last two weeks"></a>
+  <a href="assets/03-progress.png"><img src="assets/03-progress.png" width="49%" alt="Download queue showing progress, speed, time remaining and pause controls"></a>
+</p>
 
-## Check signed out before adding to Chrome
+This repository hosts the public website and help pages for the Chrome extension. It does not contain the installable extension.
 
-- https://cyberarchon.github.io/telegram-video-saver/
-- https://cyberarchon.github.io/telegram-video-saver/privacy.html
-- https://cyberarchon.github.io/telegram-video-saver/support.html
-- https://cyberarchon.github.io/telegram-video-saver/faq.html
-- https://cyberarchon.github.io/telegram-video-saver/changelog.html
+## Get started
 
-The homepage currently points to the usage instructions; it does not claim store availability. After approval, replace the “How to use it” button link in index.html with the exact URL copied from your live listing and change its label to “View on Chrome Web Store”. Do not use a made-up ID. No fundraising links, third-party scripts or tracking pixels are included.
+With the extension installed, open [Telegram Web K](https://web.telegram.org/k/) in desktop Chrome and sign in to Telegram. If the tab was open during installation, refresh it once. Telegram Web A displays a compatibility notice only.
 
-Hosting reference: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+### Save one video
+
+Open the video and click the **download arrow** on the player. You can also open the extension from the Chrome toolbar and select **Open download queue → Save current**. If the button is inactive, start playback and select **Recheck video**.
+
+### Save the last two weeks of channel videos
+
+1. Open the channel, click the extension icon and choose **Review channel videos**.
+2. Set **Last** to **2 Weeks** and select **Scan channel**. You can also choose minutes, hours, days, months or **No limit**.
+3. Watch the oldest post checked and the oldest matching video found. Choose **Stop scan & review** at any time to keep the results found so far. Scanning alone does not save files.
+4. Check the video count, filenames and estimated size. For a batch, **Test first video** saves just one file so you can check it before continuing.
+5. Return to **Channel** and select **Choose folder & save** to queue the remaining videos. Choose a dedicated folder when Chrome prompts you.
+
+The scan checks only the open chat, newest posts first. Time filters use the post date in your local time zone. Videos without a reliable post date are skipped when a time filter is active.
+
+> **Keep the same tab, chat and account open.** You can pause and resume supported downloads within that session. Refreshing or closing the tab interrupts unfinished transfers.
+
+## Manage downloads
+
+| Control | What it does |
+| --- | --- |
+| **Parallel downloads** | Run 1–6 downloads at a time per tab. Additional files wait in the queue. |
+| **Queue** | Track bytes saved, speed and estimated time remaining. Pause or cancel one file or the whole batch. |
+| **History** | Review up to 500 recent results in this Chrome profile. Remove individual entries or clear the list without deleting saved files. |
+| **Logs** | Choose **No logging**, **Normal** or **Debug**. Logging starts off. Choose which optional details to include and where to save the report. |
+
+**What does “verified” mean?** After saving, the extension checks the file size and compares small samples from the beginning and end of the file. This can catch empty or incomplete writes, but it is not a full checksum or a playback test.
+
+## Privacy and responsible use
+
+The extension uses your existing Telegram session. A scan reads message and media information from the open chat. Telegram supplies the videos directly to your browser. The developer does not operate a download server or receive automatic diagnostic reports.
+
+Download history can include filenames and is shared across Telegram accounts in the same Chrome profile. On a shared computer, use a private Chrome profile and a folder only you can access. See the [privacy policy](https://cyberarchon.github.io/telegram-video-saver/privacy.html) for details.
+
+Save only videos you own or have permission to download. Respect chat restrictions and the privacy of people in the videos.
+
+## Get help
+
+Check the [FAQ](https://cyberarchon.github.io/telegram-video-saver/faq.html) or email [Ramesh Babu](mailto:CyberArchon@outlook.com) at **CyberArchon@outlook.com**. Include the extension version, Chrome version, operating system, steps to reproduce the issue and the exact error with personal details removed. No screen recording is needed.
+
+If a report would help, follow the [diagnostic steps](https://cyberarchon.github.io/telegram-video-saver/support.html) and review the file before sharing it privately. **Never post logs publicly or send login codes, cookies, session details, private links or chat content.**
+
+---
+
+Telegram Video Saver is an independent project by Ramesh Babu. It is not affiliated with or endorsed by Telegram.
