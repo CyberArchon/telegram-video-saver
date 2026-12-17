@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#0a2148;--blue:#0852b4;--mid:#345270;--rule:#d9e6f3;--soft:#eef7ff}
+body{margin:0;font:1.06rem/1.62 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
+a{color:var(--blue);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid #00a7a6;outline-offset:4px}
+.wrap{max-width:1140px;width:90%;margin:auto}
+nav,footer .wrap,.links,.actions,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:1.3rem}
+nav,footer .wrap{justify-content:space-between;padding:1.35rem 0}
+.brand{font-size:1.12rem;font-weight:750;letter-spacing:-.035em;gap:.5rem}
+nav a,footer a,.brand{color:var(--ink);text-decoration:none}
+nav a:hover,footer a:hover,nav a[aria-current]{color:var(--blue);text-decoration:underline}
+.links,footer{font-size:.95rem;font-weight:550}
+.hero{background:linear-gradient(115deg,#091d50,#0b419f);color:white}
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:4.8rem 0}
+.hero .split{grid-template-columns:.96fr 1fr}
+.hero .copy{max-width:34em}
+.hero p{color:#ddedff}
+.hero strong{color:#81f2df}
+.hero img{width:100%;height:auto}
+h1,h2,h3{line-height:1.12;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(2.45rem,4.5vw,4.05rem);margin:.55em 0 .4em}
+h2{font-size:clamp(1.7rem,3vw,2.5rem);margin:.6em 0 .4em}
+h3{font-size:1.26rem;margin:1.5em 0 .45em}
+p{margin:.8em 0 1.2em}
+.actions{margin-top:1.75rem}
+.actions a{color:white;font-weight:650}
+.actions .button{display:inline-block;background:#86f0d9;padding:.77rem 1.25rem;color:#082747;text-decoration:none;border-radius:.55rem}
+.actions .button:hover{background:white}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:.8rem}
+figcaption,.meta{color:var(--mid);font-size:.95rem;margin-top:.6rem}
+.content{width:90%;max-width:760px;margin:3.6rem auto 5.5rem}
+.content h1{font-size:clamp(2.3rem,5vw,3.45rem)}
+.content h2{font-size:1.55rem;margin:1.7em 0 .55em}
+li+li{margin-top:.6em}
+ol,ul{padding-left:1.5em}
+.tint,footer{background:var(--soft)}
+details{border-top:1px solid var(--rule);padding:1.3rem 0}
+summary{cursor:pointer;font-weight:680;font-size:1.12rem}
+details p{margin-bottom:0}
+.notice{padding:1rem 1.3rem;border-left:4px solid #1675c9;background:var(--soft)}
+footer{padding:1.6rem 0}
+footer p{margin:0}
+@media(max-width:830px){.split,.hero .split{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0}.links,nav{gap:.85rem}.hero img{max-width:550px}.brand{font-size:1rem}.content{margin:2.7rem auto 4rem}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
