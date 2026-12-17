@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How Telegram Video Saver processes Web K messages, videos, local history and optional diagnostics.">
+<meta name="referrer" content="no-referrer">
+<title>Privacy policy | Telegram Video Saver</title>
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="index.html"><img src="assets/icon.png" width="46" height="46" alt="">Telegram Video Saver</a>
+<div class="links"><a href="index.html">Overview</a> <a href="faq.html">FAQ</a> <a href="support.html">Support</a> <a href="privacy.html" aria-current="page">Privacy</a> <a href="changelog.html">Releases</a></div>
+</nav>
+<main class="content"><h1>Privacy policy</h1><p class="meta">Telegram Video Saver · Version 1.6.1 · 16 December 2026</p><h2>What the extension does</h2>
+<p>Telegram Video Saver is an independent Chrome extension by Ramesh Babu for saving videos you own or have permission to save from Telegram Web K. It works through your existing Telegram session. It does not provide a separate login. It has no developer-operated download server, advertising, analytics or automatic reporting.</p>
+<h2>What is read in your browser</h2>
+<p>On Web K, the extension detects video players, their visibility, playback state, sources and nearby identifiers to display the current-video controls. It can hold file and stream URLs, including embedded media references, in memory. The toolbar asks the active tab for extension status. On Web A the extension displays a compatibility notice, not download controls. It does not read your general Chrome browsing history.</p>
+<p>When you request a lookup or scan, the extension can receive pages of messages and related records, including personal communications, from the open chat. It uses account, chat, message and media identifiers, the current Web K route, chat title, post dates, file references, filenames, types and sizes to identify, filter and verify the requested files. A history page can include text and information about other participants. The extension does not need to retain that text to download videos. Scrolling can change your chat position and cause normal preview loads.</p>
+<h2>Where information goes</h2>
+<p>Web K and Telegram receive the requests needed to read history and deliver media, including relevant identifiers, ranges and file references, under your existing session. The extension uses Web K’s Telegram API managers and same-origin media requests. It does not ask you for your Telegram password, login code or session cookies. Telegram handles its own service data under <a href="https://telegram.org/privacy">its privacy policy</a>.</p>
+<p>The extension writes videos and any optional log to destinations you select using Chrome’s picker. To check completed writes, it reads the final size and samples of the first and last bytes. It does not scan unrelated files for their contents. A synchronized or shared destination may make files available to others. Chrome or the operating system may remember permissions or recent files separately.</p>
+<h2>What stays on the device</h2>
+<p>Tab memory holds the queue, selection, file handles and temporary scan information. The page can retain video references from up to six recent scans. Stopping a scan keeps collected results available for review. Reloading or closing the tab clears this session state and can interrupt downloads.</p>
+<p>Chrome extension local storage keeps the parallel limit and up to 500 recent results, including filenames, status, time, byte counts, verification information and sometimes a short failure category. Names can include identifying numbers. This history can span multiple Telegram accounts in the same Chrome profile and is not separately encrypted by the extension. Other users of that profile may see it. History does not include message text, folder paths or full stream URLs.</p>
+<p>Use History to remove a record or clear the list. Removing the extension clears its local extension storage. Neither action deletes downloaded videos, partial files or exported logs. Remove these yourself in your file manager. For shared computers, use a separate protected Chrome profile and a private folder.</p>
+<h2>Optional diagnostic reports</h2>
+<p>Logging starts off on every page load. If you select Normal or Debug, the tab keeps up to 3,000 recent structured events plus summaries, local session and job numbers, timing, actions, status and error codes. Debug includes extra request and progress details. You can exclude byte counts and positions, browser major version and operating system, UTC start time, and redacted URL patterns. URL patterns are off by default. Reports exclude raw URLs, Telegram identifiers, filenames, chat names, post times, message text and video data. Counts, timing and sizes may still be sensitive.</p>
+<p>Choosing a log file enables local snapshots when events change. No logging stops capture. Clear log clears the in-memory report without deleting previously saved copies. No report is sent automatically.</p>
+<h2>Support and service providers</h2>
+<p>If you choose to email support, the developer receives your address and whatever you send, through the parties’ email providers. Share only material you authorize the developer to read for troubleshooting. Do not send private chat content, sign-in codes, sensitive links, session data or videos. Support correspondence is used to answer the request and investigate the issue. Contact the address below to request deletion of correspondence.</p>
+<p>The support website uses static pages without third-party trackers. When hosted on GitHub Pages, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub logs visitor IP addresses</a> for security. Visiting those pages or following an external link is separate from using the extension.</p>
+<h2>Limited Use and contact</h2>
+<p>The developer limits use of information to providing and supporting the video-saving feature. Data is not sold or used for advertising, profiling, credit decisions or lending. The use and transfer of information received from Google APIs adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies#limited-use">Chrome Web Store User Data Policy</a>, including its Limited Use requirements.</p>
+<p>For privacy or support requests, contact Ramesh Babu at <a href="mailto:CyberArchon@outlook.com">CyberArchon@outlook.com</a>. Changes to this policy will appear here with the updated date.</p></main>
+<footer><div class="wrap">
+<p>© 2026 Ramesh Babu<br>Independent extension. Not affiliated with or endorsed by Telegram.</p>
+<div class="links"><a href="privacy.html">Privacy policy</a><a href="support.html">Get help</a><a href="mailto:CyberArchon@outlook.com">CyberArchon@outlook.com</a></div>
+</div></footer>
+</body>
+</html>
