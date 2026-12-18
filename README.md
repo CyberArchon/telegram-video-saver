@@ -13,11 +13,16 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://chromewebstore.google.com/detail/telegram-video-saver/moaaaamlnmpjgockhnnnhknfonecemjc">Install Telegram Video Saver from the Chrome Web Store</a></strong>
+</p>
+
+<p align="center">
   <a href="https://cyberarchon.github.io/telegram-video-saver/">Website</a> ·
   <a href="https://cyberarchon.github.io/telegram-video-saver/faq.html">FAQ</a> ·
   <a href="https://cyberarchon.github.io/telegram-video-saver/privacy.html">Privacy policy</a> ·
-  <a href="https://cyberarchon.github.io/telegram-video-saver/support.html">Support</a> ·
-  <a href="https://cyberarchon.github.io/telegram-video-saver/changelog.html">Release notes</a>
+  <a href="https://cyberarchon.github.io/telegram-video-saver/support.html">Get help</a> ·
+  <a href="https://cyberarchon.github.io/telegram-video-saver/changelog.html">Release notes</a> ·
+  <a href="#support-development">Support development</a>
 </p>
 
 <p align="center">
@@ -25,11 +30,10 @@
   <a href="assets/03-progress.png"><img src="assets/03-progress.png" width="49%" alt="Download queue showing progress, speed, time remaining and pause controls"></a>
 </p>
 
-This repository hosts the public website and help pages for the Chrome extension. It does not contain the installable extension.
-
 ## Get started
 
-With the extension installed, open [Telegram Web K](https://web.telegram.org/k/) in desktop Chrome and sign in to Telegram. If the tab was open during installation, refresh it once. Telegram Web A displays a compatibility notice only.
+1. Open [Telegram Video Saver in the Chrome Web Store](https://chromewebstore.google.com/detail/telegram-video-saver/moaaaamlnmpjgockhnnnhknfonecemjc) in desktop Chrome and select **Add to Chrome**.
+2. Open [Telegram Web K](https://web.telegram.org/k/) and sign in to Telegram. If the tab was open during installation, refresh it once. Telegram Web A displays a compatibility notice only.
 
 ### Save one video
 
@@ -72,6 +76,16 @@ Check the [FAQ](https://cyberarchon.github.io/telegram-video-saver/faq.html) or 
 
 If a report would help, follow the [diagnostic steps](https://cyberarchon.github.io/telegram-video-saver/support.html) and review the file before sharing it privately. **Never post logs publicly or send login codes, cookies, session details, private links or chat content.**
 
+## Support development
+
+If Telegram Video Saver saves you time, you can help me test new releases, fix bugs and keep the extension working as Telegram Web K changes.
+
+**[Support via PayPal](https://www.paypal.me/rameshbabu71)** · PayPal: **@rameshbabu71**
+
+Donations are optional. All features are available without a donation.
+
+Thank you for supporting the project! — Ramesh Babu
+
 ---
 
-Telegram Video Saver is an independent project by Ramesh Babu. It is not affiliated with or endorsed by Telegram.
+This repository hosts the public website and documentation for Telegram Video Saver. The extension is an independent project by Ramesh Babu and is not affiliated with or endorsed by Telegram.
